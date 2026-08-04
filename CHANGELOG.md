@@ -1,5 +1,12 @@
 # @j-krolak/hello
 
+## 1.2.1
+
+### Patch Changes
+
+- 844a757: isadfadsf
+- c96234f: fdsfdsafasd
+
 ## 1.2.0
 
 ### Minor Changes
