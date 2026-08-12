@@ -1,5 +1,11 @@
 # @j-krolak/hello
 
+## 1.2.2
+
+### Patch Changes
+
+- 81a8912: Add README.md explaining this is an educational library
+
 ## 1.2.1
 
 ### Patch Changes
